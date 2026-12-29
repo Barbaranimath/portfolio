@@ -32,7 +32,7 @@ export function SiteFooter() {
             Barbara Saroukou
           </span>
           <span className="hidden text-border md:inline">|</span>
-          <span className="hidden md:inline">Data Scientist · Développeuse Web</span>
+          <span className="hidden md:inline">Analyste de données & BI · Développeuse Web</span>
         </div>
         <div className="flex items-center gap-6">
           <a
