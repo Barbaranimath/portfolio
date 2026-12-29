@@ -19,13 +19,13 @@ function HomePage() {
           {/* Left */}
           <div>
             <p className="font-mono text-xs font-medium uppercase tracking-widest text-accent">
-              Data Science · Machine Learning
+              Analyste de données & Business Intelligence
             </p>
             <h1 className="mt-4 text-5xl font-bold tracking-tight leading-[1.08] md:text-7xl">
               Barbara<br />Saroukou
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted-foreground md:text-xl">
-              Diplômée en informatique, spécialisation science des données (UQTR). Je construis des modèles de machine learning et de NLP, du nettoyage des données jusqu'à l'application en ligne, avec une attention particulière à la qualité des données et à la protection des renseignements personnels. Je vise un poste en data science.
+              Diplômée en informatique, spécialisation science des données (UQTR). Je construis des tableaux de bord et des analyses en Power BI, SQL et Python, du nettoyage des données jusqu'à l'application en ligne, avec une attention particulière à la qualité des données et à la protection des renseignements personnels. Je vise un poste en data science.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -47,8 +47,8 @@ function HomePage() {
             {/* Domaines */}
             <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-2 border-t border-border pt-8 text-xs text-muted-foreground">
               {[
-                "Machine Learning",
-                "NLP & Transformers",
+                "Power BI",
+                "Gouvernance des données",
                 "Python & SQL",
                 "Qualité des données",
                 "Développement Web",
@@ -66,7 +66,7 @@ function HomePage() {
             <div className="overflow-hidden rounded-2xl border border-border">
               <img
                 src={portrait}
-                alt="Barbara Saroukou, Data Scientist"
+                alt="Barbara Saroukou, Analyste de données"
                 className="h-full w-full object-cover"
               />
             </div>
@@ -133,14 +133,14 @@ function HomePage() {
         <div className="flex items-end justify-between gap-6">
           <div>
             <p className="font-mono text-xs font-medium uppercase tracking-widest text-muted-foreground">
-              Selected Work
+              Projets
             </p>
             <h2 className="mt-2 text-2xl font-bold tracking-tight md:text-4xl">
               Projets
             </h2>
           </div>
           <p className="hidden max-w-xs text-right text-sm text-muted-foreground md:block">
-            Sept études de cas end-to-end en data science et machine learning.
+            Sept études de cas end-to-end en analyse de données et en intelligence d'affaires.
           </p>
         </div>
 
@@ -196,14 +196,14 @@ function HomePage() {
             <div className="grid gap-5 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
               {[
                 {
-                  title: "Frontend Web",
+                  title: "Données & BI",
                   items: [
-                    "React 18, TypeScript",
-                    "Vite, Tailwind CSS",
-                    "Framer Motion",
-                    "React Router v6",
-                    "React Query",
-                    "SPA modernes",
+                    "Power BI (DAX, Power Query)",
+                    "SQL (MySQL, PostgreSQL)",
+                    "Python (Pandas, NumPy, Scikit-learn, XGBoost, SHAP)",
+                    "Excel avancé (VBA)",
+                    "ETL",
+                    "Gouvernance des données et Loi 25", "Salesforce",
                   ],
                 },
                 {
@@ -227,13 +227,13 @@ function HomePage() {
                   ],
                 },
                 {
-                  title: "Data Science & Analytics",
+                  title: "Frontend Web",
                   items: [
-                    "Python, Pandas, NumPy",
-                    "Scikit-learn, XGBoost",
-                    "SMOTE, SHAP, ROC-AUC",
-                    "Power BI, Tableau",
-                    "Google Analytics, SQL",
+                    "React 18, TypeScript",
+                    "Vite, Tailwind CSS",
+                    "shadcn/ui, Radix UI",
+                    "React Router, TanStack",
+                    "PostgreSQL, Supabase, Prisma",
                   ],
                 },
                 {
