@@ -67,7 +67,7 @@ export const projects: Project[] = [
     metrics: [
       { label: "ROC-AUC", value: "0.9792" },
       { label: "Transactions analysées", value: "284 807" },
-      { label: "Fraudes (déséquilibre)", value: "0.17 %" },
+      { label: "Fraudes (déséquilibre)", value: "0.17 %" },        { label: "Rappel (fraude)", value: "88.8 %" },
     ],
     stack: ["Python", "Scikit-learn", "XGBoost", "SMOTE", "SHAP"],
     repoUrl: "https://github.com/Barbaranimath/fraude-bancaire",
