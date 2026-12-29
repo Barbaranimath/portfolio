@@ -25,7 +25,7 @@ function HomePage() {
               Barbara<br />Saroukou
             </h1>
             <p className="mt-5 max-w-lg text-lg leading-relaxed text-muted-foreground md:text-xl">
-              Diplômée en informatique, spécialisation science des données (UQTR). Je construis des tableaux de bord et des analyses en Power BI, SQL et Python, du nettoyage des données jusqu'à l'application en ligne, avec une attention particulière à la qualité des données et à la protection des renseignements personnels. Je vise un poste en data science.
+              Diplômée en informatique, spécialisation science des données (UQTR). Je construis des tableaux de bord et des analyses en Power BI, SQL et Python, du nettoyage des données jusqu'à l'application en ligne, avec une attention particulière à la qualité des données et à la protection des renseignements personnels. Je vise un poste en analyse de données, en intelligence d'affaires ou en gouvernance des données.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -120,8 +120,8 @@ function HomePage() {
                 Mon approche : des données fiables d'abord, parce qu'un modèle ne
                 vaut que ce que valent ses données. Ensuite, des modèles qui
                 répondent à un vrai besoin, que les équipes métier comprennent et
-                dont les résultats se mesurent. Mon objectif : me spécialiser en
-                data science.
+                dont les résultats se mesurent. Je vise un poste en
+                analyse de données, en intelligence d'affaires ou en gouvernance des données.
               </p>
             </div>
           </div>
