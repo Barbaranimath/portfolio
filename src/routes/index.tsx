@@ -140,7 +140,7 @@ function HomePage() {
             </h2>
           </div>
           <p className="hidden max-w-xs text-right text-sm text-muted-foreground md:block">
-            Sept études de cas end-to-end en analyse de données et en intelligence d'affaires.
+            Huit études de cas end-to-end en analyse de données et en intelligence d'affaires.
           </p>
         </div>
 
