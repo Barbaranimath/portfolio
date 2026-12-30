@@ -133,7 +133,7 @@ export const projects: Project[] = [
     ],
     stack: ["Python", "Pandas", "Streamlit", "Pytest", "Loi 25"],
     repoUrl: "https://github.com/Barbaranimath/auditeur-qualite-donnees",
-    liveUrl: "https://auditeur-qualite-donnees-bs.streamlit.app",
+    liveUrl: "https://barbaranimath.github.io/auditeur-qualite-donnees/",
     cover: auditeurCover,
     images: [
       {
