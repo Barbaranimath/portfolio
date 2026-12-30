@@ -135,7 +135,7 @@ export const projects: Project[] = [
     cover: hospital3,
     images: [
       { src: hospital1, caption: "Analyse exploratoire des variables cliniques" },
-      { src: hospital2, caption: "Matrices de confusion et courbes ROC" }, l
+      { src: hospital2, caption: "Matrices de confusion et courbes ROC" },
       { src: hospital3, caption: "Résumé final des performances" },
     ],
   },
