@@ -70,7 +70,7 @@ export const projects: Project[] = [
       { label: "Fraudes (déséquilibre)", value: "0.17 %" },        { label: "Rappel (fraude)", value: "88.8 %" },
     ],
     stack: ["Python", "Scikit-learn", "XGBoost", "SMOTE", "SHAP"],
-    repoUrl: "https://github.com/Barbaranimath/fraude-bancaire",
+    repoUrl: "https://github.com/Barbaranimath/fraude-bancaire",    liveUrl: "https://barbaranimath.github.io/fraude-bancaire",
     cover: fraude3,
     images: [
       { src: fraude1, caption: "Distribution des classes — déséquilibre extrême" },
@@ -100,7 +100,7 @@ export const projects: Project[] = [
       { label: "Features synthétiques", value: "4 créées" },
     ],
     stack: ["Python", "XGBoost", "SHAP", "Feature Engineering"],
-    repoUrl: "https://github.com/Barbaranimath/dashboard-marketing",
+    repoUrl: "https://github.com/Barbaranimath/dashboard-marketing",    liveUrl: "https://barbaranimath.github.io/dashboard-marketing",
     cover: marketing5,
     images: [
       { src: marketing1, caption: "Analyse exploratoire et corrélations" },
