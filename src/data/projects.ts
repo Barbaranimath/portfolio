@@ -50,69 +50,8 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    slug: "detection-fraude-bancaire",
-    number: "01",
-    category: "Finance · Classification",
-    title: "Détection de Fraude Bancaire",
-    tagline: "Machine Learning sur données déséquilibrées",
-    headline: "Identifier 0,17 % de transactions frauduleuses parmi 284 807 opérations bancaires.",
-    context:
-      "Le dataset Credit Card Fraud Detection (MLG-ULB) contient 284 807 transactions réelles de cartes de crédit européennes dont seulement 492 sont frauduleuses, soit 0,173 % du total. Ce déséquilibre extrême est le vrai défi : un modèle naïf qui prédit \u00ab normal \u00bb à chaque fois afficherait 99,8 % d'accuracy sans jamais détecter une fraude.",
-    approach:
-      "Application de la technique SMOTE (Synthetic Minority Oversampling Technique) pour générer des exemples synthétiques de fraudes et équilibrer les classes d'entraînement. Comparaison rigoureuse de trois algorithmes : Random Forest, XGBoost et Régression Logistique, évalués sur ROC-AUC, précision et rappel.",
-    results:
-      "XGBoost s'impose avec un ROC-AUC de 0,9792 — il distingue correctement une fraude d'une transaction légitime dans 97,9 % des cas. L'analyse SHAP identifie les variables les plus déterminantes et rend le modèle explicable, exigence fondamentale dans le secteur bancaire réglementé.",
-    impact:
-      "Un modèle production-ready capable de réduire massivement les pertes financières tout en respectant les contraintes d'explicabilité réglementaire.",
-    metrics: [
-      { label: "ROC-AUC", value: "0.9792" },
-      { label: "Transactions analysées", value: "284 807" },
-      { label: "Fraudes (déséquilibre)", value: "0.17 %" },        { label: "Rappel (fraude)", value: "88.8 %" },
-    ],
-    stack: ["Python", "Scikit-learn", "XGBoost", "SMOTE", "SHAP"],
-    repoUrl: "https://github.com/Barbaranimath/fraude-bancaire",
-    cover: fraude3,
-    images: [
-      { src: fraude1, caption: "Distribution des classes — déséquilibre extrême" },
-      { src: fraude2, caption: "Matrices de confusion et courbes ROC des trois modèles" },
-      { src: fraude3, caption: "Résumé final des performances comparées" },
-    ],
-  },
-  {
-    slug: "nlp-actualites-financieres",
-    number: "02",
-    category: "NLP · Finance",
-    title: "Analyse de Sentiment Financier",
-    tagline: "NLP appliqué aux actualités financières",
-    headline: "Classifier le sentiment des titres financiers — du modèle classique au Transformer.",
-    context:
-      "Dataset Financial PhraseBank : 4 846 titres financiers annotés par des experts. Applications directes en trading algorithmique, veille concurrentielle et gestion de risque. Le NLP appliqué à la finance reste une compétence rare et très recherchée.",
-    approach:
-      "Pipeline complet : nettoyage (ponctuation, stopwords, tokenisation), vectorisation TF-IDF avec bigrammes sur 5 000 features, puis comparaison de Régression Logistique, Random Forest et Naive Bayes. Intégration de FinBERT, Transformer pré-entraîné sur corpus financiers — état de l'art du domaine.",
-    results:
-      "Régression Logistique : 73,40 % d'accuracy. Random Forest : 73,61 %. Naive Bayes : 70,93 %. FinBERT apporte une compréhension contextuelle supérieure des nuances financières. Des wordclouds par sentiment permettent de visualiser les termes associés à chaque polarité.",
-    impact:
-      "Maîtrise d'un pipeline NLP complet, du préprocessing classique à l'intégration de Transformers spécialisés — un savoir-faire directement transposable à la veille financière et aux signaux de marché.",
-    metrics: [
-      { label: "Accuracy (RF)", value: "73.61 %" },
-      { label: "Titres annotés", value: "4 846" },
-      { label: "Modèles comparés", value: "4 (+ FinBERT)" },
-    ],
-    stack: ["Python", "TF-IDF", "Scikit-learn", "FinBERT", "HuggingFace"],
-    repoUrl: "https://github.com/Barbaranimath/nlp-sentiment-financier",
-    cover: nlp5,
-    images: [
-      { src: nlp1, caption: "Wordclouds par polarité de sentiment" },
-      { src: nlp2, caption: "Matrices de confusion" },
-      { src: nlp3, caption: "Courbes ROC" },
-      { src: nlp4, caption: "Top features par classe" },
-      { src: nlp5, caption: "Résumé final des performances" },
-      { src: nlp6, caption: "FinBERT en temps réel — analyse de sentiment sur titres financiers (94–97% de confiance)" },
-    ],
-  },
-  {
     slug: "auditeur-qualite-donnees",
-    number: "03",
+    number: "01",
     category: "Gouvernance · Qualité des données",
     title: "Auditeur de Qualité des Données",
     tagline: "Audit automatique de fichiers et détection des renseignements personnels (Loi 25)",
@@ -142,34 +81,58 @@ export const projects: Project[] = [
       },
     ],
   },
+  { slug: "resume-screening-system", number: "02", category: "NLP · Gouvernance des données", title: "Resume Screening System — classement de CV expliqué et auditable", tagline: "Classement de CV anonymisés expliqué compétence par compétence", headline: "Classer des CV anonymisés par rapport à une offre d'emploi, en expliquant chaque score compétence par compétence.", context: "Un système NLP qui classe des CV anonymisés par rapport à une offre d'emploi, explique chaque score (compétences trouvées et manquantes) et inclut un audit d'équité. Données 100 % synthétiques, traitement en mémoire, la décision reste humaine.", approach: "Moteur TF-IDF pour comparer chaque CV à l'offre, analyse compétence par compétence avec les compétences trouvées et manquantes, puis audit d'équité sur des paires synthétiques équivalentes. Interface Streamlit pour explorer le classement et les explications.", results: "Le meilleur CV d'exemple obtient 85,7/100 en compétences (12 sur 14). L'audit d'équité sur paires synthétiques équivalentes montre un écart moyen de 0,6 point entre groupes, avec une sélection de 25 % / 25 %.", impact: "Un classement transparent et auditable : chaque score peut être expliqué et contesté, et l'équité du système est mesurée plutôt que supposée, conformément aux exigences de la Loi 25.", metrics: [ { label: "Score compétences — meilleur CV", value: "85,7 / 100" }, { label: "Compétences trouvées", value: "12 / 14" }, { label: "Écart moyen d'équité", value: "0,6 point" }, { label: "Sélection par groupe", value: "25 % / 25 %" } ], stack: ["Python", "NLP (TF-IDF)", "Streamlit", "Gouvernance des données", "Audit d'équité", "Loi 25"], repoUrl: "https://github.com/Barbaranimath/resume-screening-system", liveUrl: "https://barbaranimath.github.io/resume-screening-system/", cover: "https://opengraph.githubassets.com/1/Barbaranimath/resume-screening-system", images: [ { src: "https://opengraph.githubassets.com/1/Barbaranimath/resume-screening-system", caption: "Dépôt GitHub — Resume Screening System" } ], },
   {
-    slug: "churn-assurance",
-    number: "04",
-    category: "Assurance · Rétention",
-    title: "Prédiction du Churn Client",
-    tagline: "Anticiper les résiliations dans le secteur des assurances",
-    headline: "Identifier en avance les clients à risque pour cibler les campagnes de rétention.",
+    slug: "detection-fraude-bancaire",
+    number: "03",
+    category: "Finance · Classification",
+    title: "Détection de Fraude Bancaire",
+    tagline: "Machine Learning sur données déséquilibrées",
+    headline: "Identifier 0,17 % de transactions frauduleuses parmi 284 807 opérations bancaires.",
     context:
-      "Le dataset IBM Telco Customer Churn comprend 7 043 clients et 20 variables décrivant profil, contrat et comportement d'achat. L'enjeu business est concret : permettre aux équipes marketing de déclencher des actions de rétention avant qu'il ne soit trop tard.",
+      "Le dataset Credit Card Fraud Detection (MLG-ULB) contient 284 807 transactions réelles de cartes de crédit européennes dont seulement 492 sont frauduleuses, soit 0,173 % du total. Ce déséquilibre extrême est le vrai défi : un modèle naïf qui prédit \u00ab normal \u00bb à chaque fois afficherait 99,8 % d'accuracy sans jamais détecter une fraude.",
     approach:
-      "Nettoyage des données, encodage des variables catégorielles, application de SMOTE, puis entraînement comparatif de trois modèles. Évaluation sur ROC-AUC et rappel — métrique clé car manquer un client qui churn coûte plus cher qu'un faux positif.",
+      "Application de la technique SMOTE (Synthetic Minority Oversampling Technique) pour générer des exemples synthétiques de fraudes et équilibrer les classes d'entraînement. Comparaison rigoureuse de trois algorithmes : Random Forest, XGBoost et Régression Logistique, évalués sur ROC-AUC, précision et rappel.",
     results:
-      "La Régression Logistique surpasse ses concurrents avec un ROC-AUC de 0,8389 et un rappel de 78,88 % sur la classe \u00ab churné \u00bb — près de 8 clients sur 10 qui allaient résilier sont correctement identifiés.",
+      "XGBoost s'impose avec un ROC-AUC de 0,9792 — il distingue correctement une fraude d'une transaction légitime dans 97,9 % des cas. L'analyse SHAP identifie les variables les plus déterminantes et rend le modèle explicable, exigence fondamentale dans le secteur bancaire réglementé.",
     impact:
-      "L'analyse SHAP révèle que le type de contrat (mensuel vs annuel), l'ancienneté et les charges mensuelles sont les trois prédicteurs majeurs. Une compagnie peut désormais cibler ses clients en contrat mensuel, avec moins de 12 mois d'ancienneté et des charges élevées pour maximiser le ROI de ses campagnes.",
+      "Un modèle production-ready capable de réduire massivement les pertes financières tout en respectant les contraintes d'explicabilité réglementaire.",
     metrics: [
-      { label: "ROC-AUC", value: "0.8389" },
-      { label: "Rappel classe churn", value: "78.88 %" },
-      { label: "Clients analysés", value: "7 043" },
+      { label: "ROC-AUC", value: "0.9792" },
+      { label: "Transactions analysées", value: "284 807" },
+      { label: "Fraudes (déséquilibre)", value: "0.17 %" },        { label: "Rappel (fraude)", value: "88.8 %" },
     ],
-    stack: ["Python", "Pandas", "Scikit-learn", "SMOTE", "SHAP"],
-    repoUrl: "https://github.com/Barbaranimath/churn-assurance",
-    cover: churn4,
+    stack: ["Python", "Scikit-learn", "XGBoost", "SMOTE", "SHAP"],
+    repoUrl: "https://github.com/Barbaranimath/fraude-bancaire",
+    cover: fraude3,
     images: [
-      { src: churn1, caption: "Analyse exploratoire du comportement client" },
-      { src: churn2, caption: "Matrices de confusion et courbes ROC" },
-      { src: churn3, caption: "SHAP — variables les plus prédictives du churn" },
-      { src: churn4, caption: "Résumé final des performances" },
+      { src: fraude1, caption: "Distribution des classes — déséquilibre extrême" },
+      { src: fraude2, caption: "Matrices de confusion et courbes ROC des trois modèles" },
+      { src: fraude3, caption: "Résumé final des performances comparées" },
+    ],
+  },
+  {
+    slug: "novabureau-soutien-conformite-ti",
+    number: "04",
+    category: "Soutien TI · Conformité",
+    title: "NovaBureau — Soutien TI et Conformité",
+    tagline: "Simulation complète du service TI et du programme de conformité d'une PME",
+    headline: "Faire fonctionner, sécuriser et documenter le service TI d'une PME fictive de 20 employés.",
+    context: "Dans une petite entreprise, le soutien TI se fait souvent dans l'urgence : accès accordés sans approbation, comptes oubliés après un départ, sauvegardes jamais testées. NovaBureau est une PME montréalaise fictive de 20 employés, dont 11 en télétravail, qui manipule des renseignements personnels protégés par la Loi 25. L'objectif : bâtir un service TI structuré, mesurable et capable de produire des preuves de conformité.",
+    approach: "Catalogue de 9 services avec délais cibles et matrice de priorité impact × urgence (P1 à P4). Résolution documentée de 5 incidents types (compte verrouillé, poste lent, accès refusé, VPN, hameçonnage). Procédures d'arrivée et de départ, matrice des accès fondée sur le moindre privilège et revue trimestrielle validée par les gestionnaires. Évaluation de 12 contrôles inspirés des CIS Controls v8 et du NIST CSF 2.0. Trois scripts Python analysent 120 billets et comparent l'annuaire à la liste RH pour repérer les comptes orphelins, sans MFA ou hors matrice.",
+    results: "93 % des billets pris en charge dans les délais, 86 % résolus dans le SLA et une satisfaction de 4,4/5. Une tentative d'hameçonnage reçue par 4 employés est contenue en 27 minutes, sans compromission. La revue des accès révèle 6 écarts, dont un compte de stagiaire actif 54 jours après son départ. Le score de conformité passe de 63 % à 92 % avec le plan d'action, sans achat de logiciel.",
+    impact: "Un service TI qui laisse une trace de chaque action : la direction sait où sont les risques et dans quel ordre les corriger, les employés disposent de 7 guides et d'une campagne de sensibilisation, et l'entreprise peut répondre aux demandes de preuves de ses clients.",
+    metrics: [
+      { label: "Prise en charge dans les délais", value: "93 %" },
+      { label: "Score de conformité", value: "63 → 92 %" },
+      { label: "Hameçonnage contenu", value: "27 min" },
+    ],
+    stack: ["Python", "Microsoft 365", "MFA", "RBAC", "CIS Controls", "NIST CSF", "Loi 25"],
+    repoUrl: "https://github.com/Barbaranimath/portfolio-novabureau",
+    cover: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6017.png",
+    images: [
+      { src: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6017.png", caption: "Tableau de bord : indicateurs du soutien et score de conformité" },
+      { src: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6016.png", caption: "Affiche de la campagne de sensibilisation à l'hameçonnage" },
     ],
   },
   {
@@ -233,8 +196,70 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "simplificateurs-financiers",
+    slug: "churn-assurance",
     number: "07",
+    category: "Assurance · Rétention",
+    title: "Prédiction du Churn Client",
+    tagline: "Anticiper les résiliations dans le secteur des assurances",
+    headline: "Identifier en avance les clients à risque pour cibler les campagnes de rétention.",
+    context:
+      "Le dataset IBM Telco Customer Churn comprend 7 043 clients et 20 variables décrivant profil, contrat et comportement d'achat. L'enjeu business est concret : permettre aux équipes marketing de déclencher des actions de rétention avant qu'il ne soit trop tard.",
+    approach:
+      "Nettoyage des données, encodage des variables catégorielles, application de SMOTE, puis entraînement comparatif de trois modèles. Évaluation sur ROC-AUC et rappel — métrique clé car manquer un client qui churn coûte plus cher qu'un faux positif.",
+    results:
+      "La Régression Logistique surpasse ses concurrents avec un ROC-AUC de 0,8389 et un rappel de 78,88 % sur la classe \u00ab churné \u00bb — près de 8 clients sur 10 qui allaient résilier sont correctement identifiés.",
+    impact:
+      "L'analyse SHAP révèle que le type de contrat (mensuel vs annuel), l'ancienneté et les charges mensuelles sont les trois prédicteurs majeurs. Une compagnie peut désormais cibler ses clients en contrat mensuel, avec moins de 12 mois d'ancienneté et des charges élevées pour maximiser le ROI de ses campagnes.",
+    metrics: [
+      { label: "ROC-AUC", value: "0.8389" },
+      { label: "Rappel classe churn", value: "78.88 %" },
+      { label: "Clients analysés", value: "7 043" },
+    ],
+    stack: ["Python", "Pandas", "Scikit-learn", "SMOTE", "SHAP"],
+    repoUrl: "https://github.com/Barbaranimath/churn-assurance",
+    cover: churn4,
+    images: [
+      { src: churn1, caption: "Analyse exploratoire du comportement client" },
+      { src: churn2, caption: "Matrices de confusion et courbes ROC" },
+      { src: churn3, caption: "SHAP — variables les plus prédictives du churn" },
+      { src: churn4, caption: "Résumé final des performances" },
+    ],
+  },
+  {
+    slug: "nlp-actualites-financieres",
+    number: "08",
+    category: "NLP · Finance",
+    title: "Analyse de Sentiment Financier",
+    tagline: "NLP appliqué aux actualités financières",
+    headline: "Classifier le sentiment des titres financiers — du modèle classique au Transformer.",
+    context:
+      "Dataset Financial PhraseBank : 4 846 titres financiers annotés par des experts. Applications directes en trading algorithmique, veille concurrentielle et gestion de risque. Le NLP appliqué à la finance reste une compétence rare et très recherchée.",
+    approach:
+      "Pipeline complet : nettoyage (ponctuation, stopwords, tokenisation), vectorisation TF-IDF avec bigrammes sur 5 000 features, puis comparaison de Régression Logistique, Random Forest et Naive Bayes. Intégration de FinBERT, Transformer pré-entraîné sur corpus financiers — état de l'art du domaine.",
+    results:
+      "Régression Logistique : 73,40 % d'accuracy. Random Forest : 73,61 %. Naive Bayes : 70,93 %. FinBERT apporte une compréhension contextuelle supérieure des nuances financières. Des wordclouds par sentiment permettent de visualiser les termes associés à chaque polarité.",
+    impact:
+      "Maîtrise d'un pipeline NLP complet, du préprocessing classique à l'intégration de Transformers spécialisés — un savoir-faire directement transposable à la veille financière et aux signaux de marché.",
+    metrics: [
+      { label: "Accuracy (RF)", value: "73.61 %" },
+      { label: "Titres annotés", value: "4 846" },
+      { label: "Modèles comparés", value: "4 (+ FinBERT)" },
+    ],
+    stack: ["Python", "TF-IDF", "Scikit-learn", "FinBERT", "HuggingFace"],
+    repoUrl: "https://github.com/Barbaranimath/nlp-sentiment-financier",
+    cover: nlp5,
+    images: [
+      { src: nlp1, caption: "Wordclouds par polarité de sentiment" },
+      { src: nlp2, caption: "Matrices de confusion" },
+      { src: nlp3, caption: "Courbes ROC" },
+      { src: nlp4, caption: "Top features par classe" },
+      { src: nlp5, caption: "Résumé final des performances" },
+      { src: nlp6, caption: "FinBERT en temps réel — analyse de sentiment sur titres financiers (94–97% de confiance)" },
+    ],
+  },
+  {
+    slug: "simplificateurs-financiers",
+    number: "09",
     category: "Web · IA conversationnelle",
     title: "Les Simplificateurs Financiers",
     tagline: "Site web pour conseillers financiers avec assistant IA",
@@ -259,32 +284,6 @@ export const projects: Project[] = [
     images: [
       { src: simplificateursCover, caption: "Page d'accueil — Les Simplificateurs Financiers" },
     ],
-  },
-  {
-    slug: "novabureau-soutien-conformite-ti",
-    number: "08",
-    category: "Soutien TI · Conformité",
-    title: "NovaBureau — Soutien TI et Conformité",
-    tagline: "Simulation complète du service TI et du programme de conformité d'une PME",
-    headline: "Faire fonctionner, sécuriser et documenter le service TI d'une PME fictive de 20 employés.",
-    context: "Dans une petite entreprise, le soutien TI se fait souvent dans l'urgence : accès accordés sans approbation, comptes oubliés après un départ, sauvegardes jamais testées. NovaBureau est une PME montréalaise fictive de 20 employés, dont 11 en télétravail, qui manipule des renseignements personnels protégés par la Loi 25. L'objectif : bâtir un service TI structuré, mesurable et capable de produire des preuves de conformité.",
-    approach: "Catalogue de 9 services avec délais cibles et matrice de priorité impact × urgence (P1 à P4). Résolution documentée de 5 incidents types (compte verrouillé, poste lent, accès refusé, VPN, hameçonnage). Procédures d'arrivée et de départ, matrice des accès fondée sur le moindre privilège et revue trimestrielle validée par les gestionnaires. Évaluation de 12 contrôles inspirés des CIS Controls v8 et du NIST CSF 2.0. Trois scripts Python analysent 120 billets et comparent l'annuaire à la liste RH pour repérer les comptes orphelins, sans MFA ou hors matrice.",
-    results: "93 % des billets pris en charge dans les délais, 86 % résolus dans le SLA et une satisfaction de 4,4/5. Une tentative d'hameçonnage reçue par 4 employés est contenue en 27 minutes, sans compromission. La revue des accès révèle 6 écarts, dont un compte de stagiaire actif 54 jours après son départ. Le score de conformité passe de 63 % à 92 % avec le plan d'action, sans achat de logiciel.",
-    impact: "Un service TI qui laisse une trace de chaque action : la direction sait où sont les risques et dans quel ordre les corriger, les employés disposent de 7 guides et d'une campagne de sensibilisation, et l'entreprise peut répondre aux demandes de preuves de ses clients.",
-    metrics: [
-      { label: "Prise en charge dans les délais", value: "93 %" },
-      { label: "Score de conformité", value: "63 → 92 %" },
-      { label: "Hameçonnage contenu", value: "27 min" },
-    ],
-    stack: ["Python", "Microsoft 365", "MFA", "RBAC", "CIS Controls", "NIST CSF", "Loi 25"],
-    repoUrl: "https://github.com/Barbaranimath/portfolio-novabureau",
-    cover: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6017.png",
-    images: [
-      { src: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6017.png", caption: "Tableau de bord : indicateurs du soutien et score de conformité" },
-      { src: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6016.png", caption: "Affiche de la campagne de sensibilisation à l'hameçonnage" },
-    ],
-  },
-  { slug: "resume-screening-system", number: "09", category: "NLP · Gouvernance des données", title: "Resume Screening System — classement de CV expliqué et auditable", tagline: "Classement de CV anonymisés expliqué compétence par compétence", headline: "Classer des CV anonymisés par rapport à une offre d'emploi, en expliquant chaque score compétence par compétence.", context: "Un système NLP qui classe des CV anonymisés par rapport à une offre d'emploi, explique chaque score (compétences trouvées et manquantes) et inclut un audit d'équité. Données 100 % synthétiques, traitement en mémoire, la décision reste humaine.", approach: "Moteur TF-IDF pour comparer chaque CV à l'offre, analyse compétence par compétence avec les compétences trouvées et manquantes, puis audit d'équité sur des paires synthétiques équivalentes. Interface Streamlit pour explorer le classement et les explications.", results: "Le meilleur CV d'exemple obtient 85,7/100 en compétences (12 sur 14). L'audit d'équité sur paires synthétiques équivalentes montre un écart moyen de 0,6 point entre groupes, avec une sélection de 25 % / 25 %.", impact: "Un classement transparent et auditable : chaque score peut être expliqué et contesté, et l'équité du système est mesurée plutôt que supposée, conformément aux exigences de la Loi 25.", metrics: [ { label: "Score compétences — meilleur CV", value: "85,7 / 100" }, { label: "Compétences trouvées", value: "12 / 14" }, { label: "Écart moyen d'équité", value: "0,6 point" }, { label: "Sélection par groupe", value: "25 % / 25 %" } ], stack: ["Python", "NLP (TF-IDF)", "Streamlit", "Gouvernance des données", "Audit d'équité", "Loi 25"], repoUrl: "https://github.com/Barbaranimath/resume-screening-system", liveUrl: "https://barbaranimath.github.io/resume-screening-system/", cover: "https://opengraph.githubassets.com/1/Barbaranimath/resume-screening-system", images: [ { src: "https://opengraph.githubassets.com/1/Barbaranimath/resume-screening-system", caption: "Dépôt GitHub — Resume Screening System" } ], },];
+  },];
 
 export const getProject = (slug: string) => projects.find((p) => p.slug === slug);
-
