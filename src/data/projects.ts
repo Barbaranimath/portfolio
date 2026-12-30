@@ -131,7 +131,7 @@ export const projects: Project[] = [
       { label: "Mortalité observée", value: "32.11 %" },
     ],
     stack: ["Python", "Scikit-learn", "Random Forest", "SHAP"],
-    repoUrl: "https://github.com/Barbaranimath/readmissions-hopital", liveUrl: "https://barbaranimath.github.io/readmissions-hopital/"",
+    repoUrl: "https://github.com/Barbaranimath/readmissions-hopital", liveUrl: "https://barbaranimath.github.io/readmissions-hopital/",
     cover: hospital3,
     images: [
       { src: hospital1, caption: "Analyse exploratoire des variables cliniques" },
