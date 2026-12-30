@@ -251,10 +251,12 @@ export const projects: Project[] = [
     ],
     stack: ["Python", "Microsoft 365", "MFA", "RBAC", "CIS Controls", "NIST CSF", "Loi 25"],
     repoUrl: "https://github.com/Barbaranimath/portfolio-novabureau",
+    liveUrl:"https://barbaranimath.github.io/portfolio-novabureau/",
     cover: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6017.png",
     images: [
       { src: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6017.png", caption: "Tableau de bord : indicateurs du soutien et score de conformité" },
       { src: "https://raw.githubusercontent.com/Barbaranimath/portfolio/main/src/assets/projects/novabureau/IMG_6016.png", caption: "Affiche de la campagne de sensibilisation à l'hameçonnage" },
+      
     ],
   },
   {
