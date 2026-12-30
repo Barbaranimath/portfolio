@@ -160,7 +160,7 @@ export const projects: Project[] = [
       { label: "Clients analysés", value: "7 043" },
     ],
     stack: ["Python", "Pandas", "Scikit-learn", "SMOTE", "SHAP"],
-    repoUrl: "https://github.com/Barbaranimath/churn-assurance",
+    repoUrl: "https://github.com/Barbaranimath/churn-assurance", liveUrl: "https://barbaranimath.github.io/churn-assurance/",
     cover: churn4,
     images: [
       { src: churn1, caption: "Analyse exploratoire du comportement client" },
@@ -190,7 +190,7 @@ export const projects: Project[] = [
       { label: "Modèles comparés", value: "4 (+ FinBERT)" },
     ],
     stack: ["Python", "TF-IDF", "Scikit-learn", "FinBERT", "HuggingFace"],
-    repoUrl: "https://github.com/Barbaranimath/nlp-sentiment-financier",
+    repoUrl: "https://github.com/Barbaranimath/nlp-sentiment-financier", liveUrl: "https://barbaranimath.github.io/nlp-sentiment-financier/",
     cover: nlp5,
     images: [
       { src: nlp1, caption: "Wordclouds par polarité de sentiment" },
